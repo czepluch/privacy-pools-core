@@ -1,0 +1,3 @@
+[submodule "packages/contracts/lib/credible-std"]
+	path = packages/contracts/lib/credible-std
+	url = https://github.com/phylaxsystems/credible-std
