@@ -30,6 +30,36 @@ src = 'src/interfaces/'
 [fuzz]
 runs = 1000
 
+# Assertion profiles
+[profile.assertions]
+src = "assertions/src"
+test = "assertions/test"
+out = "assertions/out"
+cache_path = "assertions/cache"
+libs = ['../../node_modules', 'node_modules', 'lib']
+
+[profile.assertions-unit]
+src = "assertions/src"
+test = "assertions/test/unit"
+out = "assertions/out"
+cache_path = "assertions/cache"
+libs = ['../../node_modules', 'node_modules', 'lib']
+
+[profile.assertions-fuzz]
+src = "assertions/src"
+test = "assertions/test/fuzz"
+out = "assertions/out"
+cache_path = "assertions/cache"
+libs = ['../../node_modules', 'node_modules', 'lib']
+
+[profile.assertions-backtest]
+src = "assertions/src"
+test = "assertions/test/backtest"
+out = "assertions/out"
+cache_path = "assertions/cache"
+libs = ['../../node_modules', 'node_modules', 'lib']
+ffi = true
+
 [rpc_endpoints]
 mainnet = "${ETHEREUM_MAINNET_RPC}"
 sepolia = "${ETHEREUM_SEPOLIA_RPC}"

@@ -1,0 +1,8 @@
+{
+  "lib/credible-std": {
+    "tag": {
+      "name": "0.3.0",
+      "rev": "552045ca9aa2b02ec95b28c28a13c1b47f69276b"
+    }
+  }
+}
